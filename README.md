@@ -2,7 +2,7 @@
 
 <p align="center">
   <strong>Quality Assurance Engineer at trivago</strong><br>
-  M.Sc. Data Science student at Hochschule Bielefeld<br>
+  M.Sc. Data Science at Hochschule Bielefeld<br>
   B.Sc. in Computer Engineering from Kadir Has University (2024)
 </p>
 
